@@ -1,0 +1,40 @@
+.app-container {
+  text-align: center;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.card-list {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.profile-card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+  max-width: 200px;
+  transition: transform 0.2s;
+}
+
+.profile-card:hover {
+  transform: translateY(-5px);
+}
+
+.profile-image {
+  width: 100%;
+  border-radius: 50%;
+}
+
+.profile-name {
+  font-size: 1.2rem;
+  margin: 10px 0;
+}
+
+.profile-description {
+  font-size: 0.9rem;
+  color: #555;
+}
